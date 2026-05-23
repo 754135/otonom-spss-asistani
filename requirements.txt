@@ -1,5 +1,9 @@
 streamlit
 pandas
-openpyxl
-scipy
 numpy
+scipy
+pingouin
+statsmodels
+scikit-learn
+factor-analyzer
+openpyxl
